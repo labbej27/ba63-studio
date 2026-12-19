@@ -32,6 +32,18 @@ LIGNE OCCUPÉE|Quelqu'un a encore décroché dans le salon. Veuillez crier dans 
 Clavier rabattu|Minitel au dodo|glisse|4|lente
 0,00 F la minute|les 3 premières...|machine|5
 Annuaire : le 11|Nom ? Ville ? Euh...|machine|5
+3615 PÈRE NOËL|Il répond 24 h sur 24, à la minute. Papa, lui, répondra à la facture.|centre/defile|10
+3615 HOROSCOPE|Forte dépense en vue|decrypte|5
+PSEUDO : Vanessa22|En vrai : Gérard, 54 ans, deux chats|centre/defile|9
+Code postal ?|Tapez sur ENVOI. Non, pas celle-là. Celle d'à côté. Voilà. Trop tard.|defile|10
+8 nuances de gris|et on était heureux|centre|5
+Résultats du bac|Page 1 sur 412|machine|5
+Allô ? Allô ?|Non, ici le Minitel|centre|4
+CORRECTION|ANNULATION|glisse|4
+Temps de connexion|{HEURE}, déjà ?!|clignote/centre|5
+Page en cours...|[##........] souriez|machine|6|lente
+Réseau social 1988|Un écran, une prise, et toute la famille derrière|centre/defile|9
+FIN DE CONNEXION|Le téléphone est rendu à la famille|clignote/defile|8
 
 # --- La caisse, années 90 ---
 CAISSE 12|FERMÉE|clignote|5
@@ -64,6 +76,26 @@ Caisse rapide|Enfin... en théorie.|machine|5|lente
 Au suivant !|>>>|centre/rebond|6|rapide
 CODE BARRE ILLISIBLE|3 250390 000...|decrypte|5
 Le client est roi|La caisse, elle, est programmée en 1998|centre/defile|9
+SOUS-TOTAL|Respirez...|centre|4
+TOTAL|Asseyez-vous.|caisse|5
+CARTE REFUSÉE|Essayons en soufflant sur la puce|clignote/defile|8
+Frottez la carte|sur le pull. Si, si.|machine|5
+CODE À 4 CHIFFRES|Pas à voix haute !|clignote/centre|5
+APPEL CAISSE CENTRALE|La clé ! Quelqu'un a la clé ? Qui a pris la clé ?|defile|10
+ANNULATION ARTICLE|Responsable demandé. Prévoir un pique-nique.|centre/defile|9
+J'ai l'appoint !|(4 min plus tard...)|machine|6
+0,05 F|Au fond du sac. Si !|centre|4
+Juste un article|et 11 bons de réduction, dont 9 périmés|centre/defile|8
+MELON NON PESÉ|Retour case départ|clignote/centre|5
+POIDS DU POUCE|0,120 KG|caisse|4
+Bonjour !|(bis, x 412)|centre|4
+TIROIR-CAISSE|Cling !|flash|4|rapide
+On ferme dans 5 min|Un chariot plein entre dans le magasin|clignote/defile|9
+SÉPARATEUR CLIENT|-----[ À MOI ]-----|centre|5
+PASSAGE À L'EURO|100 F = 15,24 EUR|caisse|5
+En francs, ça fait ?|Ne demandez pas.|machine|5
+ERREUR DE CAISSE|0,01 F. On recompte.|clignote/centre|5
+Ticket de caisse ?|Le voici : 1 yaourt, 1 mètre 40|centre/defile|8
 
 # --- Rétro-informatique ---
 **** C64 BASIC ****|READY.|fixe|4
@@ -88,6 +120,32 @@ MATRICE 2x20|Suivez le lapin vert|decrypte|6
 BONNE NOUVELLE|Il n'y a pas d'appli|centre|4
 Vous fixez|un afficheur client|machine|5
 Et il vous|regarde aussi  o_o|glisse|5
+Bouton TURBO|33 MHz ! Attachez vos ceintures|flash/defile|8|rapide
+A:\\>|Abort, Retry, Fail ?|machine|5
+486 DX2-66|Il chauffe la pièce|centre|5
+CONFLIT D'IRQ|La carte son et l'imprimante ne se parlent plus|clignote/defile|9
+Carte son : IRQ 5|DMA 1, et une prière|machine|5
+HIMEM.SYS|Il manque 3 Ko pour lancer le jeu. Adieu la souris.|centre/defile|10
+CONFIG.SYS|Ne touche à rien !|clignote/centre|5
+Écran bleu|Au moins, c'est joli|centre|4
+Ctrl + Alt + Suppr|La gym du matin|machine|5
+Arrêt de Windows...|toujours en cours|centre|4|lente
+Vous pouvez éteindre|votre ordinateur en toute sécurité. Il n'a rien senti.|defile|10
+Disque dur 40 Mo|On ne le remplira jamais !|centre/defile|8
+DISQUETTE PLEINE|1,44 Mo de souvenirs|centre|5
+Protégée en écriture|Un bout de scotch et c'est réglé|centre/defile|8
+IMPRIMANTE MATRICIELLE|Zzzzt... Zzzzt... Zzzzt... Les voisins savent que vous imprimez.|defile|10
+BOURRAGE PAPIER|Il n'y a pas de papier|clignote/defile|7
+Plug and Play|Brancher, et prier|machine|5
+Modem 56k|1 chanson = 1 nuit|centre|4
+Téléchargement 99 %|Connexion perdue|clignote|5
+Souffler dessus|Réparation certifiée|centre|5
+PERITEL|À l'envers, toujours|centre|5
+LISTING DU MAGAZINE|4 pages tapées, 1 faute. Bonne chance.|centre/defile|9
+?SYNTAX ERROR|READY.|fixe|4
+GURU MEDITATION|Ommmmmmmmm...|clignote/centre|5
+INSERT COIN|10 F la partie|clignote/centre|5
+Bip long, 2 courts|C'est la carte vidéo|machine|5
 
 # --- Heure et date ---
 {DATE}|{HEURE}|centre|8
