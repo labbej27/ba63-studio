@@ -1,0 +1,6 @@
+# Produits par make ; les .exe sont distribués dans les Releases
+*.exe
+*.res
+*.tmp
+# Réglages propres à chaque machine
+ba63.ini

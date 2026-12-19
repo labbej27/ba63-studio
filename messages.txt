@@ -1,0 +1,96 @@
+﻿# messages.txt - messages de l'afficheur BA63
+#
+# Format :  ligne1|ligne2|effet|durée_en_secondes|vitesse
+# Effets :  fixe, centre, droite, clignote, flash, defile, rebond, machine,
+#           glisse, decrypte, caisse - ou un effet par ligne : clignote/defile
+# Vitesse : lente, normale, rapide (facultatif)
+# 20 caractères maximum par ligne, sauf avec defile et rebond.
+# {HEURE} et {DATE} sont remplacés en direct. \| affiche une barre verticale.
+
+# --- LABBEJ27 ---
+LABBEJ27|labbej27.fr|centre|5
+LABBEJ27|Idées innovantes en action  ***  labbej27.fr|defile|10
+Idées innovantes|en action|machine|5
+LABBEJ27|1 idée achetée = 1 idée offerte, dans la limite des neurones disponibles|defile|10
+LABBEJ27|Idées en stock|decrypte|5
+Idées innovantes|Livrées sans notice|glisse|5
+labbej27.fr|<<< c'est par là|centre/rebond|7
+
+# --- Minitel ---
+3615 LABBEJ27|Connexion...|machine|5
+Connexion...|Fnct+Sommaire|clignote|4
+1200 bauds|et 0 publicité !|centre|4
+Bip du modem|Biiiip... Krrrrrr... Tuuuut... Pschhhhh... Connecté ! Et plus personne ne peut téléphoner.|defile|10
+Videotex :|25 lignes de bonheur|centre|4
+MINITEL|La 3D ? En Videotex, il suffisait de plisser les yeux.|defile|10
+FACTURE DU 3615|À cacher aux parents|centre|4
+Appuyez sur ENVOI|puis sur REPETITION|machine|5
+3615 CODE SECRET|Accès autorisé|decrypte|5
+Touche SUITE|Touche RETOUR|glisse|4
+LIGNE OCCUPÉE|Quelqu'un a encore décroché dans le salon. Veuillez crier dans l'escalier.|clignote/defile|10
+1200 bauds|Une image ? Comptez le temps d'un café. En couleur ? Prenez aussi le dessert.|centre/defile|10
+Clavier rabattu|Minitel au dodo|glisse|4|lente
+0,00 F la minute|les 3 premières...|machine|5
+Annuaire : le 11|Nom ? Ville ? Euh...|machine|5
+
+# --- La caisse, années 90 ---
+CAISSE 12|FERMÉE|clignote|5
+Caisse 12 fermée|Voyez la caisse 13, fermée aussi. La 14 ouvre dès que vous changez de file.|defile|10
+TOTAL|128,50 F|caisse|5
+RENDU MONNAIE|1,50 F|caisse|4
+BONBONS DU PETIT|12,90 F|caisse|4
+Vous avez la carte|fidélité ?|centre|4
+Non ? Vous la voulez|Toujours non ? Bon.|machine|6
+Un chèque ?|Une pièce d'identité, la date, la signature, et le sourire de la file derrière.|defile|10
+Ticket thermique :|garanti 3 semaines|centre|4
+Article sans prix|appel au rayon 7...|machine|5
+PRIX INCONNU|« Si ça ne passe pas, c'est que c'est gratuit ! » (entendu 40 fois aujourd'hui)|defile|10
+Merci de votre|visite !|centre|4
+10 articles maximum|On vous a vu. 11.|machine|5
+BIP|BIP|rebond|5|rapide
+PROMO DU JOUR|2 sourires pour le prix d'un, offre valable jusqu'à la fermeture|flash/defile|10
+TAPIS ROULANT|_o__[]__O___|centre/rebond|7
+Sac plastique ?|Gratuit, en 1995 !|glisse|5
+CHARIOT|Celui qui tire à gauche est toujours le vôtre|centre/defile|10
+PIÈCE DE 10 F|Rendez le chariot !|clignote/centre|5
+1 KG DE CLOUS|ET 1 KG DE PLUMES|centre|3
+TOTAL|2 KG|caisse|4
+PAIN, LAIT, OEUFS|et 14 trucs en plus|machine|5
+TOTAL|312,75 F|caisse|5
+Vous veniez pour|du pain, au départ|centre|4
+ANNONCE MICRO|Le petit Kévin attend ses parents à l'accueil. Il a déjà mangé trois sucettes.|clignote/defile|10
+FIN DE ROULEAU|Ne bougez plus !|clignote|4
+Caisse rapide|Enfin... en théorie.|machine|5|lente
+Au suivant !|>>>|centre/rebond|6|rapide
+CODE BARRE ILLISIBLE|3 250390 000...|decrypte|5
+Le client est roi|La caisse, elle, est programmée en 1998|centre/defile|9
+
+# --- Rétro-informatique ---
+**** C64 BASIC ****|READY.|fixe|4
+LOAD "*",8,1|SEARCHING...|machine|5
+PRESS PLAY ON TAPE|Le temps d'un goûter, de deux dessins animés, et... ?LOAD ERROR|defile|10
+BBS LABBEJ27|1 ligne, 1 appelant|centre|4
+NO CARRIER|Maman a décroché !|clignote|4
+Windows XP|Toujours en caisse !|centre|4
+Mise à jour 1 sur 1|Non merci, ça marche|machine|5
+640 Ko, ça suffit|à tout le monde|centre|4
+Disquette 1 sur 27|Insérez la n° 2|machine|5
+ERREUR CLAVIER|Absent. Tapez sur F1|clignote/centre|5
+C:\\>format c:|Non, je plaisante !|machine|5
+10 PRINT "SALUT"|20 GOTO 10|fixe|4
+SALUT SALUT SALUT SALUT SALUT SALUT|SALUT SALUT SALUT SALUT SALUT SALUT|defile/defile|6|rapide
+Souris à boule|À nettoyer à l'ongle|centre|4
+CASSETTE BLOQUÉE|Munissez-vous d'un stylo et tournez doucement|clignote/defile|10
+.  o  O  o  .|Écran de veille|rebond/centre|7
+Défragmentation|[####......] 2 jours|centre|5
+Bug de l'an 2000|Toujours en attente|glisse|5
+MATRICE 2x20|Suivez le lapin vert|decrypte|6
+BONNE NOUVELLE|Il n'y a pas d'appli|centre|4
+Vous fixez|un afficheur client|machine|5
+Et il vous|regarde aussi  o_o|glisse|5
+
+# --- Heure et date ---
+{DATE}|{HEURE}|centre|8
+Il est {HEURE}|L'heure du goûter ?|centre|5
+Nous sommes le|{DATE}|centre/glisse|5
+{HEURE}|Déjà ? La caisse ne voit pas le temps passer.|centre/defile|9
